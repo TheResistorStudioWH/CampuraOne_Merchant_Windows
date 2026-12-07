@@ -1,39 +1,25 @@
-# Campura One — Governance and External Representation / 项目治理与对外授权
+# Campura One Merchant Windows — Legacy Governance / 旧版项目治理与对外授权
 
 Effective date / 生效日期: 2026-12-07
 
 ## English
 
-### 1. Authorship and stewardship
-Lin Shay ([LShayc1owN](https://github.com/LShayc1owN)) is the original developer and rights holder of the original material identified in LICENSE, and is the contact for requests relating to those rights. The Resistor Studio WH is the development organization. Membership, repository administration and non-development responsibilities do not automatically confer authorship, copyright ownership or authority to represent the project.
+This repository contains the retired Windows merchant implementation. Official maintenance, source updates and releases have ceased; the Flutter successor is a separate project.
 
-### 2. External representation
-Prior written authorization from the person or body entitled to grant it is required to act on behalf of Campura One at lectures, speeches, workshops, demonstrations, pitches, competitions, interviews, award applications, commercial negotiations and other external engagements. Access to the repository or membership in the organization is not sufficient authorization. Authorization is specific to its stated scope, occasion, materials and duration; it cannot be transferred or expanded without further permission.
+Lin Shay (LShayc1owN) and Yun12-cmd are credited participants. Under the agreed special permission in LICENSE, both have equal, non-exclusive authority to independently distribute historical versions and give lectures, presentations, demonstrations or similar activities about this legacy implementation, with accurate attribution and a clear retired-project designation. Neither may misrepresent contributions or bind the other, represent the current Campura One project, or claim authority over other repositories. Neither requires separate case-by-case approval from the other for activities within this agreed permission, subject to applicable law and third-party rights.
 
-### 3. Attribution and individual claims
-All statements about authorship, development, ownership and contributions must accurately reflect the facts. No person may claim another person's work as their own, inflate their individual contribution, or imply project endorsement or authority they do not possess. Real contributions, including non-development contributions, must be credited fairly.
+Other persons must obtain authorization for uses beyond the applicable public license or legal exceptions. Official project maintenance and publication remain discontinued; historical distribution under the special permission does not constitute an official new release.
 
-### 4. Project materials and permission
-Use of source code, documentation, designs, screenshots, presentation materials and other protected project material is governed by the applicable license and law. Prior written permission is required for uses outside those permissions. Contact Lin Shay via https://github.com/LShayc1owN and specify the event, organizer, purpose, materials, intended attribution and requested scope. Silence is not consent. Retain a written record of the authorization.
-
-### 5. Limits and acceptance
-This document describes the project's representation policy and does not independently grant copyright or trademark rights, override existing licenses, or restrict lawful discussion, criticism, quotation or other statutory rights. Internal contractual duties require separate agreement where applicable. Changes to this policy do not retroactively invalidate existing permissions.
+This document applies only to this repository and its historical versions. It does not transfer copyright, determine shares, override existing rights or establish contractual obligations beyond actual agreement. A written agreement should record and govern the participants' respective rights.
 
 ## 中文
 
-### 一、作者与项目管理
-Lin Shay（[LShayc1owN](https://github.com/LShayc1owN)）为 LICENSE 所涵盖、由其享有相应权利的原创材料的原始开发者及权利人，也是相关授权申请的联系人。开发组织为 The Resistor Studio WH。组织成员身份、仓库管理权限及非开发性职责不自动产生作者身份、著作权或项目代表权。
+本仓库为已停止维护的旧版 Windows 商户端。官方维护、源码更新和版本发布均已停止，Flutter 重构版为独立项目。
 
-### 二、对外代表权
-代表 Campura One 开展讲座、演讲、研讨会、公开展示、路演、竞赛、采访、奖项申报、商业谈判及其他对外活动，须事先取得有权授权的个人或机构的书面许可。仓库访问权限或组织成员身份不能替代授权。授权仅限于明确约定的范围、场合、材料及期限；未经进一步授权，不得转授或扩大范围。
+Lin Shay（LShayc1owN）与 Yun12-cmd 均获得相应贡献署名。按照 LICENSE 所记载的双方特别授权，双方享有同等、非独占的权限，可各自分发旧版历史版本并就旧版开展讲座、演讲、演示等活动，须准确署名并说明项目已停止维护。在已约定许可范围内，双方不需逐次取得对方批准，但须遵守适用法律及第三方权利。任何一方不得冒领成果、未经授权代表对方作出承诺、代表现行 Campura One 或主张其他仓库的权限。
 
-### 三、署名与个人成果声明
-有关作者身份、开发过程、权利归属及贡献的陈述必须符合事实。不得冒领他人成果、夸大个人贡献或暗示并不存在的项目背书或代表权。真实贡献（包括非开发性贡献）应得到如实、公平的署名。
+其他人超出公众许可或法定例外使用材料，仍须取得相应授权。特别授权下的历史版本分发不代表恢复官方维护或发布新版本。
 
-### 四、项目材料与授权申请
-源码、文档、设计、截图、演示材料及其他受保护材料的使用，遵循相应许可证及适用法律。超出已有许可的使用须事先取得书面授权。请通过 https://github.com/LShayc1owN 联系 Lin Shay，并说明活动、主办方、目的、材料、署名安排及所申请的范围。未回复不构成同意，应保留授权书面记录。
+本文件仅适用于本仓库及其历史版本，不转让版权、不确定权属份额、不覆盖已有权利，亦不在双方实际约定之外独立设定合同义务。建议双方通过书面协议记录各自的权利与义务。
 
-### 五、适用边界与协议
-本文件说明项目的对外代表政策，不独立授予著作权或商标权，不覆盖已有许可证，不限制合法讨论、评论、引用及其他法定权利。组织成员的合同义务在必要时须另行达成协议。本政策的修改不追溯撤销此前有效的授权。
-
-See also / 另见：[LICENSE](LICENSE), [AUTHORS.md](AUTHORS.md).
+See [LICENSE](LICENSE), [AUTHORS.md](AUTHORS.md).
