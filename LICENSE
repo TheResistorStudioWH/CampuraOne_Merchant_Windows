@@ -1,59 +1,59 @@
-Campura One — Source-Available License and Rights Notice
-Version 1.0 — 2026-12-07
+Campura One Merchant Windows — Legacy Source-Available License and Rights Notice
+Version 1.1 — 2026-12-07
 
-Copyright © 2026 Lin Shay (LShayc1owN).
-Project: Campura One
+Copyright © 2026 Lin Shay (LShayc1owN) and Yun12-cmd, each as to their respective rights in the original material and jointly where applicable.
+Project: Campura One Merchant Windows (legacy Windows implementation)
 Development organization: The Resistor Studio WH
-All rights reserved except as expressly granted below.
 
-1. Scope and attribution
-This license covers only original material in this repository for which Lin Shay holds the relevant rights ("Covered Material"). Lin Shay is the original developer of that material. Organization membership, administrative access and non-development roles do not establish authorship or ownership. Actual third-party authorship and contributions must be accurately acknowledged. Third-party code, dependencies, assets and separately licensed materials remain subject to their applicable terms.
+1. Scope and historical versions
+This notice concerns only the original material in this repository, including its historical source revisions, for which Lin Shay and/or Yun12-cmd hold the relevant rights ("Legacy Material"). It recognizes both as contributors to this legacy project. It does not determine ownership shares or transfer copyright. Third-party material remains under its own terms. Existing valid licenses, permissions and mandatory legal rights are not revoked or retroactively restricted.
 
-2. Limited permission
-Permission is granted to view, read, make local copies, run and privately modify Covered Material solely for personal, non-commercial learning, research and evaluation. Retain copyright and attribution notices. Viewing and forking on GitHub remain subject to GitHub's Terms of Service. No further permission is granted.
+2. Archive status
+This implementation is retired and superseded by CampuraOne_Merchant_Desktop. Official development, source updates and releases of the legacy implementation have ceased. Historical copies may remain available for reference. The special permissions below do not restart official development or release activity.
 
-3. No misrepresentation of authorship
-Do not remove or falsify attribution, misrepresent authorship, development history, ownership or the extent of any person's contributions, or present another person's work as your own. This condition applies to all persons relying on this license, including organization members, collaborators, maintainers and administrators.
+3. Public permission
+Others may view, read, make local copies, run and privately modify Legacy Material solely for personal non-commercial learning, research and evaluation, retaining attribution and copyright notices. Viewing and forking on GitHub remain subject to its Terms of Service. Beyond this permission, public distribution, commercial or production use, and use of protected materials in presentations, competitions or professional activities require authorization from the relevant rights holders unless independently licensed or permitted by law.
 
-4. Public presentations, competitions and professional use
-Except where an independent existing license or applicable law permits the activity, prior written permission from the relevant rights holder is required to reproduce, adapt, distribute, publicly display or otherwise exercise exclusive rights in Covered Material beyond Section 2 in lectures, speeches, workshops, public demonstrations, pitches, competitions, coursework, academic submissions, award applications, portfolios or professional and promotional activities. Commercial use, production deployment and redistribution are not authorized by this license. Nothing herein prohibits truthful descriptions of one's actual role, lawful discussion, criticism, quotation, independently created material or other uses permitted by law.
+4. Equal legacy-project authorization
+As recorded by agreement of the two participants, Lin Shay and Yun12-cmd have equal, non-exclusive permission, as between them and to the extent of rights they may lawfully grant, to independently distribute existing historical versions of Legacy Material and to give lectures, presentations, demonstrations and similar activities concerning this legacy implementation, including showcasing their actual contributions. Such activity must retain accurate attribution, comply with third-party terms, and clearly identify the implementation as retired. Neither may claim sole authorship of jointly created material, misrepresent contributions, imply endorsement by the current project or organization, or bind the other participant without separate authorization. This permission does not confer rights to sublicense third-party rights or transfer ownership.
 
-5. No implied representation or endorsement
-This license does not authorize anyone to speak, present, negotiate, accept interviews, apply for awards or make commitments on behalf of Campura One or its rights holder. Project representation requires separate prior written authorization from the person or body entitled to grant it. Repository access, organization membership, administrative roles and participation in project activities alone do not constitute such authorization. No permission to imply endorsement, sponsorship or affiliation is granted.
+5. Strict separation from other projects
+The special permission in Section 4 applies exclusively to CampuraOne_Merchant_Windows and its historical versions. It grants no rights, authorship, ownership or authority over the Flutter successor CampuraOne_Merchant_Desktop, any other Campura One repository, future versions or other organization projects. Any separate contribution rights or independently valid licenses remain unaffected. No authority to represent the current Campura One project or its development organization is conferred.
 
-6. Reservation of rights and limitations
-All rights not expressly granted are reserved by their respective holders. No patent or trademark license is granted. Nothing in this license restricts statutory exceptions, mandatory legal rights or permissions already validly granted, including previously applicable licenses and third-party licenses. This is a source-available license, not an OSI-approved open-source license. It does not impose obligations on persons who do not rely on its permissions or otherwise agree to them beyond those provided by applicable law. No warranties are provided to the extent permitted by applicable law.
+6. Reservation and exceptions
+All other rights are reserved by their respective holders. Nothing prohibits truthful descriptions, lawful discussion, criticism, quotation, independently created materials or statutory exceptions. Existing grants remain valid under their terms. This source-available license is not an OSI-approved open-source license. No warranties are provided to the extent allowed by law. The written agreement between the participants, if any, governs their respective ownership and contractual obligations.
 
-7. Permission requests
-Contact Lin Shay through https://github.com/LShayc1owN to request written permission, specifying the use, materials, audience, event and attribution. Silence does not constitute permission.
+7. Contact
+Lin Shay: https://github.com/LShayc1owN
+Yun12-cmd: https://github.com/Yun12-cmd
 
 ---
 
-Campura One — 源码公开许可与权利声明
-版本 1.0 — 2026-12-07
+Campura One 旧版 Windows 商户端 — 源码公开许可与权利声明
+版本 1.1 — 2026-12-07
 
-版权所有 © 2026 Lin Shay（LShayc1owN）。
-项目：Campura One
+版权所有 © 2026 Lin Shay（LShayc1owN）与 Yun12-cmd，各自就享有权利的原创材料保留权利；共同享有的部分依实际权属处理。
+项目：Campura One Merchant Windows（旧版 Windows 实现）
 开发组织：The Resistor Studio WH
-除下文明确授权外，保留全部权利。
 
-一、适用范围及署名
-本许可仅适用于本仓库中由 Lin Shay 享有相应权利的原创材料（下称“受保护材料”）。Lin Shay 为该等材料的原始开发者。组织成员身份、管理权限或非开发性职责本身不构成作者身份或权利归属的依据。应如实注明第三方作者及实际贡献。第三方代码、依赖、素材及单独许可材料继续适用各自的授权条款。
+一、适用范围与历史版本
+本声明仅适用于本仓库及其历史源码版本中由 Lin Shay 和/或 Yun12-cmd 享有相应权利的原创材料（下称“旧版材料”），确认双方均为旧版项目贡献者。本声明不确定版权份额，不构成著作权转让。第三方材料遵循原有条款。此前有效的许可、授权及强制性法律权利不因本声明而被追溯撤销或限制。
 
-二、有限许可
-允许仅为个人、非商业的学习、研究及评估目的查看、阅读、在本地复制受保护材料，并私下运行和修改副本。须保留版权与署名声明。GitHub 平台内查看及 Fork 仍适用 GitHub 服务条款。本许可不授予其他权利。
+二、归档状态
+本实现已停止维护，由 CampuraOne_Merchant_Desktop 重构版取代。旧版官方开发、源码更新及版本发布均已停止，历史副本可保留供查阅。以下特别授权不代表恢复官方开发或发布。
 
-三、禁止虚假署名及贡献声明
-不得删除或伪造署名，不得虚报受保护材料的作者身份、开发历史、权利归属或任何人的实际贡献范围，不得将他人的成果冒充为自己的成果。本条适用于所有依赖本许可的人，包括组织成员、协作者、维护者和管理员。
+三、公众许可
+其他人仅可为个人非商业学习、研究及评估目的查看、阅读、本地复制、运行及私下修改旧版材料，并保留版权及署名。GitHub 平台内查看及 Fork 遵循其服务条款。超出上述范围的公开分发、商业或生产使用，以及在讲座、竞赛或职业活动中使用受保护材料，除已有独立许可或法律允许外，须取得相应权利人授权。
 
-四、公开演讲、竞赛及职业用途
-除已有独立许可或适用法律另有允许外，在讲座、演讲、研讨会、公开演示、路演、竞赛、课程作业、学术提交、评奖申报、作品集、职业或宣传活动中，超出第二条授权范围复制、改编、分发、公开展示或以其他方式行使受保护材料的专有权利，须事先取得相应权利人的书面许可。本许可不授权商业使用、生产部署或再分发。本条不禁止如实说明实际职责、合法讨论、评论、引用、独立创作或其他法律允许的行为。
+四、旧版项目双方同等授权
+根据双方达成的约定，在双方依法有权授予许可的范围内，Lin Shay 与 Yun12-cmd 就旧版材料享有同等、非独占的特别授权，可各自分发已有历史版本，并就该旧版实现开展讲座、演讲、演示及类似活动、展示自身真实贡献。上述活动须保留准确署名、遵守第三方条款，并明确标识该实现已停止维护。双方均不得将共同创作部分冒称为个人独立成果、虚报贡献、暗示现行项目或组织背书，或未经另行授权代表对方作出承诺。本授权不构成著作权转让或第三方权利的再许可。
 
-五、无默示代表权或背书
-本许可不授权任何人代表 Campura One 或其权利人开展演讲、展示、谈判、采访、奖项申报或作出承诺。代表项目须事先另行取得有权授权的个人或机构的书面许可。仓库访问权限、组织成员身份、管理职责或参加项目活动本身不构成此类授权。本许可不授予暗示背书、赞助或关联关系的许可。
+五、与其他项目严格隔离
+第四条特别授权仅适用于 CampuraOne_Merchant_Windows 及其历史版本，不延伸至 Flutter 重构版 CampuraOne_Merchant_Desktop、其他 Campura One 仓库、未来版本或组织其他项目，不授予这些项目的署名、版权、分发或代表权。实际独立贡献权利与此前有效的独立许可不受影响。本声明不授予代表现行 Campura One 项目或开发组织的权限。
 
-六、权利保留及限制
-所有未明确授予的权利均由相应权利人保留。本许可不授予专利或商标许可。本许可不限制法定例外、强制性法律权利或此前已经合法授予的许可，包括此前适用的许可证及第三方材料许可证。本许可属于源码公开许可，并非 OSI 认可的开源许可证。对于未依赖本许可、亦未以其他方式接受本许可的人，本许可不额外设定超出适用法律规定的义务。在适用法律允许的范围内，不提供任何保证。
+六、保留权利与例外
+其他权利由相应权利人保留。本声明不限制如实说明职责、合法讨论、评论、引用、独立创作或法定例外。已有授权按其原条款继续有效。本许可属于源码公开许可，并非 OSI 认可的开源许可证。在法律允许范围内不提供保证。双方如另有书面协议，其约定适用于双方权属及合同义务。
 
-七、授权申请
-请通过 https://github.com/LShayc1owN 联系 Lin Shay，说明拟使用方式、材料、受众、活动及署名安排，并申请书面授权。未回复或保持沉默不构成同意。
+七、联系方式
+Lin Shay：https://github.com/LShayc1owN
+Yun12-cmd：https://github.com/Yun12-cmd
