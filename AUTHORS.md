@@ -1,23 +1,18 @@
-# Campura One — Authors and Contributions / 作者与贡献声明
+# Campura One Merchant Windows — Legacy Authors and Contributions / 旧版作者与贡献声明
 
-## Original development / 原始开发
+- **Lin Shay ([LShayc1owN](https://github.com/LShayc1owN))** — original project developer and contributor.
+- **[Yun12-cmd](https://github.com/Yun12-cmd)** — contributor to this legacy Windows implementation.
 
-- **Lin Shay ([LShayc1owN](https://github.com/LShayc1owN))** — original developer and copyright holder of the original materials for which Lin Shay holds the relevant rights.
-- Project: Campura One
-- Development organization: The Resistor Studio WH
+Both participants are credited for their actual contributions to this repository, including its historical source revisions. This notice recognizes their contribution and the equal legacy-project permissions stated in LICENSE, not a determination of copyright shares or attribution of every individual commit to both people. Existing commit authorship and third-party attribution remain intact.
 
-Lin Shay is the original developer of the project's original materials covered by the repository's LICENSE. This statement does not claim ownership of third-party code, assets or other independently licensed material.
+This repository is retired. The Flutter successor and other Campura One projects are separate; this attribution and special permission do not extend to them.
 
-Organization membership, repository administration, access privileges and non-development responsibilities do not, by themselves, constitute software authorship or copyright ownership. Actual contributions, including non-code contributions, should be described accurately and attributed to their respective contributors. Git history and other contemporaneous development records may be consulted as evidence, but commit counts alone do not establish legal authorship.
+## 中文
 
-No person may misrepresent their role or claim another person's work as their own. Corrections or additional attribution supported by evidence may be submitted to the project maintainer.
+Lin Shay（LShayc1owN）与 Yun12-cmd 均为本旧版 Windows 商户端的贡献者。双方均应获得与实际贡献相符的署名，并依据 LICENSE 享有旧版项目同等特别授权。
 
-## 中文声明
+本声明涵盖本仓库历史源码版本，但不代表每次提交均由两人共同完成，不确定著作权份额，不变更历史提交的真实作者及第三方署名。
 
-Lin Shay（LShayc1owN）为本仓库 LICENSE 所涵盖、由其享有相应权利的 Campura One 原创材料的原始开发者及版权持有人。开发组织为 The Resistor Studio WH。
-
-本声明不主张第三方代码、素材或其他独立许可材料的权利。组织成员身份、仓库管理权限、访问权限及非开发性职责本身不构成软件作者身份或版权归属的依据。任何实际贡献（包括非代码贡献）均应如实描述并归于对应贡献者。Git 历史及同期开发记录可作为证据，但提交数量本身不决定法律上的作者身份。
-
-不得虚报自身职责或将他人成果冒充为自己的成果。如需补充或更正署名，请向项目维护者提供相应依据。
+本仓库已停止维护。署名与特别授权不延伸至 Flutter 重构版或其他 Campura One 项目。
 
 See [LICENSE](LICENSE) and [GOVERNANCE.md](GOVERNANCE.md).
